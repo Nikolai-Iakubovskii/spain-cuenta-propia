@@ -11,7 +11,7 @@ Comprobado el 2026-12-14 con la [ficha de Policía Nacional](https://sede.polici
 
 ## Citas de una familia
 
-Cada persona necesita su propia cita salvo que la propia oficina acepte otra gestión. Una experiencia en CNP Gijón el 14 de diciembre de 2026 permitió tramitar a un menor que tenía una cita posterior, y a la cónyuge le cambiaron una cita de otra ciudad al día siguiente en Gijón. Fue una decisión práctica de esa oficina, no una regla ni un derecho exigible.
+Cada persona necesita su propia cita salvo que la propia oficina acepte otra gestión. Una experiencia en CNP Gijón el 14 de diciembre de 2026 permitió tramitar a un menor que tenía una cita posterior, y a la cónyuge le cambiaron una cita de otra ciudad al día siguiente en Gijón. La cola era larga y la atención de la cónyuge quedó para el día siguiente. Fue una decisión práctica de esa oficina, no una regla ni un derecho exigible.
 
 No canceles una cita futura hasta tener constancia de que la persona ya fue atendida o de que la oficina la sustituyó. Al cancelar, identifica por persona, fecha, oficina y número de justificante para no anular una cita nueva por error.
 
@@ -19,7 +19,7 @@ No canceles una cita futura hasta tener constancia de que la persona ya fue aten
 
 La oficina entrega un resguardo de solicitud o renovación. Guárdalo fuera de este repositorio junto con el original: contiene datos personales, posibles datos de lote y la información de recogida.
 
-La fecha indicada verbalmente o por escrito para recoger la tarjeta es una referencia de esa oficina. Confirma la disponibilidad por el canal oficial indicado en el resguardo, usando el lote o el mecanismo de consulta que corresponda a la provincia. Haz la comprobación de manera periódica y no solicites una nueva cita de recogida si el resguardo ya muestra una cita manuscrita o asignada hasta reconciliar ambos datos.
+La fecha indicada verbalmente o por escrito para recoger la tarjeta es una referencia de esa oficina. En la experiencia de Gijón, la oficina indicó aproximadamente un mes para producción y recogida. No es un plazo universal ni una garantía. Confirma la disponibilidad por el canal oficial indicado en el resguardo, usando el lote o el mecanismo de consulta que corresponda a la provincia. Haz la comprobación de manera periódica y no solicites una nueva cita de recogida si el resguardo ya muestra una cita manuscrita o asignada hasta reconciliar ambos datos.
 
 Para recoger la tarjeta, lleva el pasaporte vigente y el resguardo. En una renovación, lleva también la TIE caducada si la oficina la solicita para entregarla.
 
