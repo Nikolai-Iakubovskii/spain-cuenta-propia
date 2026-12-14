@@ -70,6 +70,7 @@ Fuente: [Hoja 15](https://www.inclusion.gob.es/web/migraciones/w/15.-renovacion-
 | --- | --- | --- |
 | Descargar la resolución y comprobar tipo, vigencia, ámbito y fecha de efectos | al notificarse | resolución |
 | Alta en Seguridad Social (RETA) | 191.3 y 191.4: un mes desde la notificación; inicial: tres meses desde la entrada | Hoja 55, Hoja 55 bis, art. 85.7 |
-| Solicitar la TIE personalmente: cita previa, EX-17, tasa 790-012, foto, pasaporte y huellas | un mes desde el alta (o desde la notificación en renovación) | hoja de la ruta; [documentación TIE](https://sede.administracionespublicas.gob.es/procedimientos/index/categoria/34) |
+| Solicitar la TIE personalmente: cita previa, EX-17, tasa 790-012 individual, foto, pasaporte y huellas | un mes desde el alta (o desde la notificación en renovación) | [documentación TIE de Policía](https://sede.policia.gob.es/portalCiudadano/_es/tramites_extranjeria_tramite_tarjeta_residencia_residenciaytrabajo.php/index.php); [guía de huellas y recogida](tie-huellas-y-recogida.md) |
+| Guardar resguardo privado y comprobar la disponibilidad antes de recoger la TIE | tras huellas y hasta recogida | [guía de huellas y recogida](tie-huellas-y-recogida.md) |
 | Recoger la TIE y guardar copia | cuando esté lista | comisaría |
 | Anotar la próxima fecha de renovación o modificación | al recibir la TIE | ledger privado |

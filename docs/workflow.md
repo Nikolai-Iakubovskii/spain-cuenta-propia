@@ -48,3 +48,7 @@ Las tasas siguen el modelo, epígrafe e importe vigentes de la ruta; en las modi
 - Tres meses sin resolución: silencio negativo en modificaciones e iniciales, positivo en renovaciones. No inferir aprobación por un estado intermedio.
 - Concesión: comprobar tipo, vigencia, ámbito y fecha de efectos; alta en Seguridad Social y TIE en los plazos de la ruta ([checklist](checklists.md#después-de-la-concesión-todas-las-rutas)).
 - Denegación: registrar el pie de recurso (recurso, órgano y plazo) y elevarlo a la persona; el agente no presenta recursos sin alcance explícito.
+
+## 7. Huellas y recogida de TIE
+
+Después de las huellas, registrar de forma privada el resguardo, la oficina, el dato de disponibilidad que comunique la oficina y cualquier cita de recogida. Comprobar periódicamente la disponibilidad por el canal oficial de la provincia. No inferir que una cita de familia vale para otra persona y no cancelar una cita antigua hasta confirmar cuál ha sido sustituida. La [guía TIE](tie-huellas-y-recogida.md) separa los requisitos oficiales de una experiencia puntual de atención familiar en Gijón.
